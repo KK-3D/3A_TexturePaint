@@ -74,6 +74,8 @@ For a first test, open `example/Cubo_UV.lwo` and select its **PaintUV** map. The
 
 The tool works with three separate kinds of data:
 
+<img width="615" height="623" alt="Captura de ecrã 2026-11-03 205824" src="https://github.com/user-attachments/assets/19c7bb05-0e56-4c62-8622-32272c8d9404" />
+
 | Data | Purpose | Saved by |
 |---|---|---|
 | Modeler object and UV map | Geometry onto which the image is painted | Modeler's normal object-saving commands |
@@ -89,6 +91,8 @@ Saving a painting project does not save the object. A PNG does not preserve the 
 | **Brush** | Painting modes, brush shape, symmetry, alpha presets, Ink controls, history depth, and viewport display |
 | **Texture** | Texture creation/import, PNG output, automatic saving, and layered project files |
 | **Layers** | Active layer, names, visibility, opacity, stacking order, clearing, and layer image import |
+
+<img width="512" height="342" alt="Captura de ecrã 2026-11-03 205153" src="https://github.com/user-attachments/assets/60a4312f-c3fb-4760-b4ad-e61649f9ab03" />
 
 Status and error messages appear in Modeler's tool help/status line. There is no separate Status field in Numeric.
 
