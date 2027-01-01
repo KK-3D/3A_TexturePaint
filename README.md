@@ -74,13 +74,13 @@ For a first test, open `example/Cubo_UV.lwo` and select its **PaintUV** map. The
 
 The tool works with three separate kinds of data:
 
-<img width="615" height="623" alt="Captura de ecrã 2026-11-03 205824" src="https://github.com/user-attachments/assets/19c7bb05-0e56-4c62-8622-32272c8d9404" />
-
 | Data | Purpose | Saved by |
 |---|---|---|
 | Modeler object and UV map | Geometry onto which the image is painted | Modeler's normal object-saving commands |
 | Layered painting project (`.tpaint`) | Eight editable layers and the texture's working state | Project safety saves and **Save Project** |
 | Flattened texture (`.png`) | Image used by materials or other applications | Image auto-save, **Save Texture Now**, or **Export PNG** |
+
+<img width="615" height="623" alt="Captura de ecrã 2026-11-03 205824" src="https://github.com/user-attachments/assets/19c7bb05-0e56-4c62-8622-32272c8d9404" />
 
 Saving a painting project does not save the object. A PNG does not preserve the editable layers. Keep the object, layered project, and final PNG together in your production workflow.
 
